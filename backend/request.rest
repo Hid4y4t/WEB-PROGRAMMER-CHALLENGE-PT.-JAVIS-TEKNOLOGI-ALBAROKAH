@@ -1,0 +1,25 @@
+GET http://localhost:5000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsIm5hbWUiOiJKb2huIERvZSAyIiwiZW1haWwiOiJqaG9uMkBnbWFpbC5jb20iLCJpYXQiOjE3NjEwOTU4MDIsImV4cCI6MTc2MTA5NTgzMn0.5sijYwpO5_LFpCXpiyt71OFxYTKSUzvc2JK5f8ASzQY
+###
+POST http://localhost:5000/register
+Content-Type: application/json
+
+{
+    "name": "John Doe 3",
+    "email": "jhon2@gmail.com",
+    "password": "12345678",
+    "confPassword": "12345678"
+}
+###
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "email": "jhon2@gmail.com",
+    "password": "12345678"
+}
+###
+GET http://localhost:5000/token
+
+###
+DELETE http://localhost:5000/logout
